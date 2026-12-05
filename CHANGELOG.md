@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.9.13] - 2026-12-05
+
+- TAG: [v0.9.13][0.9.13t]
+- COVERAGE: 92.66% -- 202/218 lines in 6 files
+- BRANCH COVERAGE: 79.49% -- 62/78 branches in 6 files
+- 42.55% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 51 project files since the last release:
   - code and tests (2)
   - configuration (1)
@@ -48,17 +65,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.9.12] - 2026-11-15
 
@@ -506,7 +517,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.12...HEAD
+[Unreleased]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.13...HEAD
+[0.9.13]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.12...v0.9.13
+[0.9.13t]: https://github.com/galtzo-floss/yard-fence/releases/tag/v0.9.13
 [0.9.12]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.11...v0.9.12
 [0.9.12t]: https://github.com/galtzo-floss/yard-fence/releases/tag/v0.9.12
 [0.9.11]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.10...v0.9.11
