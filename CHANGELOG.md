@@ -22,9 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 14 project files since the last release:
-  - workflows (14)
-
 ### Deprecated
 
 ### Removed
@@ -36,20 +33,19 @@ Please file a bug if you notice a violation of semantic versioning.
 ## [0.9.13] - 2026-12-05
 
 - TAG: [v0.9.13][0.9.13t]
-- COVERAGE: 92.66% -- 202/218 lines in 6 files
-- BRANCH COVERAGE: 79.49% -- 62/78 branches in 6 files
+- COVERAGE: 95.41% -- 208/218 lines in 6 files
+- BRANCH COVERAGE: 84.62% -- 66/78 branches in 6 files
 - 42.55% documented
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 51 project files since the last release:
+- [kc] kettle-jem/template: updated 65 project files since the last release:
   - code and tests (2)
   - configuration (1)
   - dependencies (22)
   - documentation (3)
   - other (5)
-  - workflows (18)
-
+  - workflows (32)
 - kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
   badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.
 - kettle-jem-template-20261203-004 - Development Gemfiles now pass
