@@ -38,6 +38,8 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.
 
+- Widen the rdoc constraint to `>= 6.11`, `< 9` so consumers can resolve rdoc 8.2.0, which fixes GHSA-r7hm-9qmr-qfh4 (path traversal in the ri documentation server); adds an rdoc 8.2+ CI matrix lane (fixes #56)
+
 ### Deprecated
 
 ### Removed
