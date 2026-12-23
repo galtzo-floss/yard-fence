@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.9.14] - 2026-12-23
+
+- TAG: [v0.9.14][0.9.14t]
+- COVERAGE: 92.66% -- 202/218 lines in 6 files
+- BRANCH COVERAGE: 79.49% -- 62/78 branches in 6 files
+- 42.55% documented
+
+### Added
+
 - kettle-jem-template-20261206-002 - New optional `templates.include` / `templates.exclude` config keys layer durable per-project deviations over the template profile's default entries; both are re-applied on every templating run. Typical use: monorepos that lint at the root can exclude member RuboCop configs (`exclude: [.rubocop, .rubocop.yml, .rubocop_rspec.yml]`) without the profile sync restoring them.
 
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
@@ -49,10 +68,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261215-001 - Default CI platforms to Linux for projects without a platform selection; macOS and Windows can be enabled in kettle-jem configuration.
 - kettle-jem-template-20261216-002 - Duel performance regression guards are now enabled by default for `full`-profile gems (opt out with `workflows.duel: false`), seeding a starter `duel/boot_duel.rb` (`duel_process` using `code:` for Duel 0.4.0+) when no `duel/**/*_duel.rb` benchmarks exist yet; existing projects with custom `duel_process` benchmarks should rename `ruby:` to `code:` for Duel 0.4.0.
-
-### Deprecated
-
-### Removed
 
 ### Fixed
 
@@ -88,8 +103,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261217-001 - Copyright notices (`LICENSE.md` and related files) collapse author name aliases from kettle-jem's packaged defaults even when this project's `.structuredmerge/kettle-jem.yml` predates them, removing duplicate holder lines for the same person.
 - kettle-jem-template-20261222-001 - `.gitignore` now ignores `Gemfile.local.lock` unanchored at any depth so local-path Bundler lockfiles in standalone gems and monorepo subgems are not accidentally committed.
 - kettle-jem-template-20261223-001 - Ignore Combustion internal application test logs.
-
-### Security
 
 ## [0.9.13] - 2026-12-05
 
@@ -577,7 +590,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.13...HEAD
+[Unreleased]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.14...HEAD
+[0.9.14]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.13...v0.9.14
+[0.9.14t]: https://github.com/galtzo-floss/yard-fence/releases/tag/v0.9.14
 [0.9.13]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.12...v0.9.13
 [0.9.13t]: https://github.com/galtzo-floss/yard-fence/releases/tag/v0.9.13
 [0.9.12]: https://github.com/galtzo-floss/yard-fence/compare/v0.9.11...v0.9.12
