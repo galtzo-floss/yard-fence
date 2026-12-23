@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    yard-fence (0.9.13)
+    yard-fence (0.9.14)
       rdoc (>= 6.11, < 9)
       version_gem (~> 1.1, >= 1.1.19)
       yard (~> 0.9, >= 0.9.37)
@@ -875,7 +875,7 @@ CHECKSUMS
   yaml-converter (0.2.10) sha256=4a63ff3b9be2b3552fc22d262e0401650e266493076823adb79d391f713781b0
   yaml-merge (8.0.6) sha256=6006d46eb69f468461158f78ac8c1d4bd6edc3c858bc4d95a6d837fd77ebd986
   yard (0.9.47) sha256=5da92c42b3846ba34185dc70c78d3be5396d2d62f59521b59674e65a1c33af1f
-  yard-fence (0.9.13)
+  yard-fence (0.9.14)
   yard-galtzo (0.1.1) sha256=5e71cb7f301441a66a1b3fcb52d3f15896741ca64eef6d949c3fcd60cabfd1ac
   yard-junk (0.1.0) sha256=e85fe2ec1afa47313decd333447b53458cb1ed49b510b70015fdc3041a94bcdd
   yard-lint (1.15.0) sha256=e96da1b8cd052c5af09616db7729c7e9aa651a984c63ea322f55c9e422e52480
